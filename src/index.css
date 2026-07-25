@@ -1,13 +1,43 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #c4c6caa5;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.headingstyle {
+  text-align: center;
+  color: white;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  padding: 20px;
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.card {
+  width: 350px;
+  margin: 40px auto;
+  padding: 25px;
+  background: rgba(14, 237, 229, 0.577);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.shaka {
+  color: #6a11cb;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.callme {
+  color: #555;
+  font-size: 18px;
+  font-weight: normal;
 }
