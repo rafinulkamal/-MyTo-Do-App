@@ -1,5 +1,5 @@
-const callme = "Nothing To See Here";
-const shaka = "Bring a Like U Mean";
+const callme = ".......I am a React component";
+const shaka = "None of your business";
 
 function Card(){
   return(
